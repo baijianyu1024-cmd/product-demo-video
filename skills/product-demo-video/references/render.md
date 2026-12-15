@@ -32,11 +32,11 @@ python3 /path/to/product-demo-video/scripts/video.py render work/citations.json 
 
 ## Layout and shared project style
 
-Use the approved cover typography, palette and spacing. Confirm product framing and the planned bottom footer space on the first body scene preview, then use them consistently afterward. Keep the original states in full; an approved push-in or pan can be prepared as a single-view frame sequence.
+For a full demo, carry the cover typography, palette and spacing into the body. Check product framing and footer space on the first body scene. For a standalone clip, render the scene directly. Keep the original states in full. A push-in or pan can be prepared as a single-view frame sequence.
 
 | `layout` | Composition |
 | --- | --- |
-| `top` | Default. Product and label above the sentence, full capture beneath it. |
+| `top` | Default. Product at top left and `label` at top right (e.g. `01 · 查看引用` for a chapter), sentence above the full capture. |
 | `split` | Product, full sentence and label on the left, full portrait capture on the right. Landscape captures also fit within this display area. |
 | `full` | Fits the supplied picture or title artwork to the entire frame, with letterboxing when needed. Set `headline`, `product` and `label` empty because the artwork contains its own text. |
 
@@ -91,7 +91,7 @@ The direct CLI checks supported rendering fields. Put design node IDs, approved 
 
 Use a distinct output path for a revision. View the approval composition, then inspect the actual starting screen, action, and readable result at normal player size. Reuse approved narration and source media for corrections.
 
-Confirm the cover still before making the first body scene. A cover can use approved full-frame artwork with `layout: "full"`, empty `headline`, `product` and `label`, and one still in `shots`. Add its approved narration only when requested, holding the cover for the entire line. Keep it separate from the ordered body scenes.
+For new cover artwork, start with a still. Follow the review scope in `SKILL.md`. A cover can use full-frame artwork with `layout: "full"`, empty `headline`, `product` and `label`, and one still in `shots`. Add its approved narration only when requested, holding the cover for the entire line. Keep it separate from the ordered body scenes.
 
 ```bash
 python3 /path/to/product-demo-video/scripts/video.py assemble outputs/demo.mp4 \
